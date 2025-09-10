@@ -1,0 +1,27 @@
+.parent{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    
+}
+.card {
+  border: 2px solid #f4f0f0;
+  width: 200px;
+  padding: 5px;
+  height: 400px;
+  border-radius: 7px;
+  background-color: #1a37ab;
+}
+
+.title {
+  color: darkblue;
+  font-size: 24px;
+}
+
+.description {
+  color: #555;
+  font-size: 16px;
+}
+.image{
+  width: 200px;
+}
