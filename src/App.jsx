@@ -18,8 +18,6 @@ function App() {
       
       <button onClick={Change}>click me..!</button>
       <h1>{Data}</h1>
-      <Card name={'DSP'} roll={"5515"}/>
-      <Card name={'iughliugdt'} roll={"riluhtlih"}/>
     </>
   );
 }
